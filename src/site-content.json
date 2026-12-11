@@ -1,0 +1,395 @@
+{
+  "organization": {
+    "name": "D+T Management Konsult",
+    "tagline": "Computer training and agriculture",
+    "siteUrl": "https://dtkonsultoleh.com.ng",
+    "location": "Oleh, Delta State, Nigeria",
+    "email": "dtmanagementkonsultoleh@gmail.com",
+    "phoneLabel": "+234 803 399 0502",
+    "phone": "+2348033990502",
+    "whatsappNumber": "2348033990502",
+    "hours": "Monday–Friday, 9:00 AM–3:00 PM",
+    "offices": [
+      {
+        "name": "Oleh head office",
+        "address": "135 Emore Road, Oleh, Isoko South LGA, Delta State, Nigeria"
+      },
+      {
+        "name": "Ozoro office",
+        "address": "3 Etevie Road, by Ala Square, Ozoro, Delta State, Nigeria"
+      },
+      {
+        "name": "Bomadi office",
+        "address": "After Head Bridge, by Water Board Junction, Bomadi, Delta State, Nigeria"
+      }
+    ]
+  },
+  "contact": {
+    "formEndpoint": ""
+  },
+  "home": {
+    "title": "Computer Skills & Farming in Oleh",
+    "description": "Explore computer skills training and farming operations at D+T Management Konsult in Oleh, Delta State, Nigeria.",
+    "slideDurationMs": 6500,
+    "slides": [
+      {
+        "id": "training",
+        "label": "Computer skills",
+        "title": "Build practical",
+        "emphasis": "computer skills.",
+        "description": "From Microsoft Office to web design, explore hands-on computer training with D+T Management Konsult in Oleh, Delta State.",
+        "image": "/images/hero-computer.webp",
+        "position": "center 48%",
+        "primary": {
+          "label": "Explore computer skills",
+          "href": "/computer-skills"
+        },
+        "secondary": {
+          "label": "Explore agriculture",
+          "href": "/agriculture"
+        }
+      },
+      {
+        "id": "farming",
+        "label": "Agriculture",
+        "title": "Explore our",
+        "emphasis": "farming operations.",
+        "description": "Get to know our fish, tomato, yam, cassava, and vegetable farming activities in Delta State.",
+        "image": "/images/hero-farm.webp",
+        "position": "center 55%",
+        "primary": {
+          "label": "Explore agriculture",
+          "href": "/agriculture"
+        },
+        "secondary": {
+          "label": "Explore computer skills",
+          "href": "/computer-skills"
+        }
+      }
+    ],
+    "featuredSkillIds": [
+      "web-design",
+      "ui-ux-design",
+      "microsoft-office"
+    ],
+    "featuredFarmIds": [
+      "fish-farming",
+      "tomato-farming",
+      "vegetable-farming"
+    ],
+    "skillsIntro": "Find a skill you can put to work.",
+    "farmingIntro": "Explore what we grow and raise in Delta State.",
+    "testimonialHeading": "Testimonials",
+    "testimonials": [
+      {
+        "quote": "I wanted to feel more comfortable using spreadsheets at work. Practising with a simple budget helped me see what Excel could do.",
+        "name": "",
+        "context": "Microsoft Office",
+        "isPlaceholder": true
+      },
+      {
+        "quote": "Building a page from scratch helped me understand how a website comes together. I could see my progress with every change I made.",
+        "name": "",
+        "context": "Web Design",
+        "isPlaceholder": true
+      }
+    ]
+  },
+  "pages": {
+    "skills": {
+      "title": "Computer Skills",
+      "description": "Explore 10 practical computer skills at D+T Management Konsult, including Web Design, UI/UX Design, Microsoft Office, SQL, and Python.",
+      "slideDurationMs": 6500,
+      "slides": [
+        {
+          "id": "web-design",
+          "label": "Web Design",
+          "title": "Web Design",
+          "description": "Build responsive websites with practical HTML and CSS projects.",
+          "image": "/images/skills-web-design.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Browse all 10 skills",
+            "href": "#skills-catalogue"
+          }
+        },
+        {
+          "id": "ui-ux-design",
+          "label": "UI/UX Design",
+          "title": "UI/UX Design",
+          "description": "Turn ideas into clear, useful interfaces with wireframes and clickable prototypes.",
+          "image": "/images/skills-ui-ux-design.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Browse all 10 skills",
+            "href": "#skills-catalogue"
+          }
+        },
+        {
+          "id": "microsoft-office",
+          "label": "Microsoft Office",
+          "title": "Microsoft Office",
+          "description": "Create documents, spreadsheets, and presentations for everyday work.",
+          "image": "/images/skills-microsoft-office.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Browse all 10 skills",
+            "href": "#skills-catalogue"
+          }
+        },
+        {
+          "id": "sql-databases",
+          "label": "SQL & Databases",
+          "title": "SQL & Databases",
+          "description": "Organise records and use SQL to find answers in your data.",
+          "image": "/images/skills-sql-databases.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Browse all 10 skills",
+            "href": "#skills-catalogue"
+          }
+        }
+      ]
+    },
+    "agriculture": {
+      "title": "Agriculture",
+      "description": "Explore D+T Management Konsult’s fish, tomato, yam, cassava, and vegetable farming activities in Delta State.",
+      "slideDurationMs": 6500,
+      "slides": [
+        {
+          "id": "fish-farming",
+          "label": "Fish Farming",
+          "title": "Fish Farming",
+          "description": "Explore our fish farming activity and ask about the fish we raise in Delta State.",
+          "image": "/images/agriculture-fish-farming.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Explore fish farming",
+            "href": "/agriculture/fish-farming"
+          }
+        },
+        {
+          "id": "tomato-farming",
+          "label": "Tomato Farming",
+          "title": "Tomato Farming",
+          "description": "Discover our tomato farming activity and ask about varieties and seasonal harvests.",
+          "image": "/images/agriculture-tomato-farming.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Explore tomato farming",
+            "href": "/agriculture/tomato-farming"
+          }
+        },
+        {
+          "id": "yam-farming",
+          "label": "Yam Farming",
+          "title": "Yam Farming",
+          "description": "Get to know our yam farming activity, from growing plots to harvested tubers.",
+          "image": "/images/agriculture-yam-farming.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Explore yam farming",
+            "href": "/agriculture/yam-farming"
+          }
+        },
+        {
+          "id": "cassava-farming",
+          "label": "Cassava Farming",
+          "title": "Cassava Farming",
+          "description": "Explore our cassava farming activity and enquire about varieties and harvest availability.",
+          "image": "/images/agriculture-cassava-farming.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Explore cassava farming",
+            "href": "/agriculture/cassava-farming"
+          }
+        },
+        {
+          "id": "vegetable-farming",
+          "label": "Vegetable Farming",
+          "title": "Vegetable Farming",
+          "description": "Discover our vegetable farming activity and ask what is growing this season.",
+          "image": "/images/agriculture-vegetable-farming.webp",
+          "position": "center center",
+          "primary": {
+            "label": "Explore vegetable farming",
+            "href": "/agriculture/vegetable-farming"
+          }
+        }
+      ]
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn about D+T Management Konsult, its computer training, farming activities, and offices in Delta State.",
+      "intro": "D+T Management Konsult brings together practical computer training and farming in Delta State, helping people explore digital skills and learn about our agricultural work.",
+      "image": {
+        "src": "/images/about-instructor.webp",
+        "alt": "A Nigerian vocational instructor helping adult learners at a computer",
+        "position": "center center"
+      },
+      "training": "Our computer skills cover workplace tools and digital projects, from Microsoft Office and computer basics to web design, SQL, and networking.",
+      "farming": "Our agricultural work covers fish farming and crop production, including tomatoes, yams, cassava, and vegetables.",
+      "story": {
+        "title": "Our story",
+        "paragraphs": [
+          "Based in Oleh, Delta State, D+T Management Konsult works in two areas: computer training and agriculture. Our computer skills cover everyday workplace tools, creative projects, and technical subjects.",
+          "Our farming work includes fish farming and growing tomatoes, yams, cassava, and vegetables. With offices in Oleh, Ozoro, and Bomadi, our team welcomes questions about training and farming activities."
+        ]
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Contact D+T Management Konsult in Oleh, Delta State, to ask about computer skills training or one of its farming operations.",
+      "intro": "Ask us about a computer skill or farming activity. We are here to help.",
+      "image": {
+        "src": "/images/contact-reception.webp",
+        "alt": "A welcoming reception desk at a vocational training centre in Delta State",
+        "position": "center 18%"
+      }
+    }
+  },
+  "computerSkills": [
+    {
+      "id": "computer-basics",
+      "name": "Computer Basics",
+      "icon": "computer",
+      "summary": "Manage files, browse the web, use email, and build confidence with everyday computer tasks."
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office",
+      "icon": "office",
+      "summary": "Create documents, spreadsheets, and presentations with Word, Excel, and PowerPoint."
+    },
+    {
+      "id": "web-design",
+      "name": "Web Design",
+      "icon": "web",
+      "summary": "Build mobile-friendly websites with HTML and CSS and understand how pages fit together."
+    },
+    {
+      "id": "ui-ux-design",
+      "name": "UI/UX Design",
+      "icon": "design",
+      "summary": "Map user journeys, design screens, and build clickable prototypes in Figma."
+    },
+    {
+      "id": "sql-databases",
+      "name": "SQL & Databases",
+      "icon": "database",
+      "summary": "Organise records and write SQL queries to retrieve, filter, and summarise data."
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "icon": "graphics",
+      "summary": "Make flyers, posters, and social media graphics using layout, colour, and typography."
+    },
+    {
+      "id": "python-programming",
+      "name": "Python Programming",
+      "icon": "code",
+      "summary": "Write small programs, work with data, and automate everyday tasks with Python."
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data Analysis & Visualisation",
+      "icon": "chart",
+      "summary": "Prepare data and turn it into clear reports and interactive dashboards in Power BI."
+    },
+    {
+      "id": "computer-hardware",
+      "name": "Computer Hardware & Troubleshooting",
+      "icon": "hardware",
+      "summary": "Identify computer components and diagnose common desktop and laptop problems."
+    },
+    {
+      "id": "computer-networking",
+      "name": "Computer Networking",
+      "icon": "network",
+      "summary": "Learn the fundamentals of setting up wired and Wi-Fi networks for homes and small offices."
+    }
+  ],
+  "farmingActivities": [
+    {
+      "id": "fish-farming",
+      "name": "Fish Farming",
+      "summary": "Explore our fish farming operation and ask the team about fish varieties, location, and availability.",
+      "description": "Get in touch with D+T about fish farming in Delta State, including what the team raises and where the operation is based.",
+      "image": {
+        "src": "/images/fish.webp",
+        "alt": "A farm worker lifting a fishing net beside a pond"
+      },
+      "detail": "Fish farming is part of D+T’s work in Delta State. The team can tell you which fish it raises, where the operation is based, and what is currently available.",
+      "inquiryTopics": [
+        "Fish varieties and sizes",
+        "Current availability",
+        "Farm location"
+      ]
+    },
+    {
+      "id": "tomato-farming",
+      "name": "Tomato Farming",
+      "summary": "Find out about our tomato farming activity, what we grow, and when tomatoes are available.",
+      "description": "Learn about D+T Management Konsult’s tomato farming activity in Delta State and ask about the crop and current availability.",
+      "image": {
+        "src": "/images/tomatoes.webp",
+        "alt": "Ripe red tomatoes growing on green vines"
+      },
+      "detail": "Tomatoes are one of the crops D+T grows. Contact the team to learn more about its tomato plots, what it is growing this season, and how to enquire about a harvest.",
+      "inquiryTopics": [
+        "Tomato varieties",
+        "Growing location",
+        "Current and upcoming harvests"
+      ]
+    },
+    {
+      "id": "yam-farming",
+      "name": "Yam Farming",
+      "summary": "Explore our yam production and ask the team about varieties and upcoming harvests.",
+      "description": "Explore D+T Management Konsult’s yam farming activity in Delta State and contact the team about varieties and harvests.",
+      "image": {
+        "src": "/images/yam.webp",
+        "alt": "Freshly harvested, brown-skinned yam tubers"
+      },
+      "detail": "D+T grows yams as part of its crop production. Ask the team what varieties it is growing, where the plots are located, and when it expects to harvest.",
+      "inquiryTopics": [
+        "Yam varieties",
+        "Growing location",
+        "Expected harvest dates"
+      ]
+    },
+    {
+      "id": "cassava-farming",
+      "name": "Cassava Farming",
+      "summary": "Learn about our cassava farming activity and enquire about the crop and harvest.",
+      "description": "Learn about D+T Management Konsult’s cassava farming activity in Delta State and ask about harvest availability.",
+      "image": {
+        "src": "/images/cassava.webp",
+        "alt": "A bundle of harvested cassava roots"
+      },
+      "detail": "Cassava is one of the root crops in D+T’s farming operations. You can contact the team to ask about its plots, crop varieties, and harvest availability.",
+      "inquiryTopics": [
+        "Cassava varieties",
+        "Growing location",
+        "Harvest availability"
+      ]
+    },
+    {
+      "id": "vegetable-farming",
+      "name": "Vegetable Farming",
+      "summary": "Explore our vegetable farming activity and ask what is growing this season.",
+      "description": "Explore D+T Management Konsult’s vegetable farming activity in Delta State and ask what is in season.",
+      "image": {
+        "src": "/images/vegetables.webp",
+        "alt": "Rows of leafy green vegetables in a farm bed"
+      },
+      "detail": "D+T grows vegetables in Delta State. Contact the team for details on what it is growing, which vegetables are currently in season, and where the operation is based.",
+      "inquiryTopics": [
+        "Vegetables in season",
+        "Growing location",
+        "Current availability"
+      ]
+    }
+  ]
+}

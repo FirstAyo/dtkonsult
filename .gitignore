@@ -1,0 +1,5 @@
+node_modules/
+.prerender/
+dist/
+.vercel/
+.DS_Store

@@ -1,0 +1,5 @@
+# About Us placeholder photo
+
+Generated with the built-in imagegen tool. This illustrative scene is not a photograph of D+T staff or learners. Saved as `public/images/about-instructor.webp`, WebP quality 80.
+
+Use case: photorealistic-natural. Asset type: wide 16:9 website About Us hero placeholder photo. A Nigerian vocational instructor patiently helping two adult Nigerian learners at a desktop computer in a modest modern computer training classroom in Delta State, southern Nigeria. Instructor pointing at the screen, learners engaged and confident, realistic hands and natural expressions, computer screen showing a simple spreadsheet. All people and the main computer concentrated on the right half, faces clustered around 75% of frame width so a narrow mobile crop still shows the teaching interaction. Left half quiet softly focused classroom wall and desks with generous negative space for white website copy. Natural window daylight, warm authentic documentary photography, realistic skin and materials. No added text, no logos, no watermark.
