@@ -3,6 +3,7 @@ import { FarmCards, InquiryActions, SkillCards } from '../components/Cards.jsx';
 import { PageIntro } from '../components/Layout.jsx';
 import { HeroCarousel } from '../components/HeroCarousel.jsx';
 import { HeroBanner } from '../components/HeroBanner.jsx';
+import { ManagementCommittee } from '../components/ManagementCommittee.jsx';
 import { content } from '../routes.js';
 
 export function Skills() {
@@ -95,7 +96,8 @@ export function About() {
           </div>
         </div>
       </section>
-      <section className="section section-tinted section-compact" aria-labelledby="locations">
+      <ManagementCommittee committee={content.pages.about.committee} />
+      <section className="section section-compact" aria-labelledby="locations">
         <div className="container">
           <div className="section-heading" data-animate><h2 id="locations">Our locations</h2></div>
           <ul className="card-grid office-grid" role="list">

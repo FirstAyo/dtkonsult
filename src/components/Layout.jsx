@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import {
-  LuChevronRight, LuMail, LuMapPin, LuMenu, LuPhone, LuSprout, LuX,
+  LuChevronRight, LuMail, LuMapPin, LuMenu, LuPhone, LuX,
 } from 'react-icons/lu';
 import { content, navigation } from '../routes.js';
 
@@ -9,7 +9,7 @@ const { organization } = content;
 function Brand() {
   return (
     <a className="brand" href="/" aria-label={organization.name + ' home'}>
-      <span className="brand-mark"><LuSprout aria-hidden="true" /></span>
+      <img className="brand-logo" src={organization.logo.src} srcSet={organization.logo.srcSet} sizes="(max-width: 784px) 52px, 68px" alt="" width="256" height="256" />
       <span className="brand-text">{organization.name}</span>
     </a>
   );
