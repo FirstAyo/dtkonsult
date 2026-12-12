@@ -20,6 +20,7 @@ export function ManagementCommittee({ committee }) {
                   <figcaption>
                     <span className="member-role">{member.role}</span>
                     <h3>{member.name}</h3>
+                    <p className="member-description">{member.description}</p>
                   </figcaption>
                 </figure>
               </li>

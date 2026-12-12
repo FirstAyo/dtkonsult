@@ -322,6 +322,7 @@ main:focus { outline: none; }
 .member-portrait-card figcaption { padding: 1.4rem; }
 .member-role { display: block; color: var(--lime); font-size: .75rem; font-weight: 750; letter-spacing: .055em; margin-bottom: .65rem; }
 .member-portrait-card h3 { color: white; font-size: clamp(1.25rem, 1.7vw, 1.5rem); line-height: 1.25; }
+.member-description { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #ffffff26; color: #e0eade; font-size: .93rem; line-height: 1.8; }
 .member-bio-card { position: relative; height: 100%; padding: 2rem 1.6rem; border: 1px solid var(--line); border-radius: 1.2rem; background: white; box-shadow: 0 8px 24px #102c2205; }
 .member-bio-card::before { content: ''; display: block; width: 2.5rem; height: .25rem; background: var(--green); border-radius: 1rem; margin-bottom: 1.5rem; }
 .member-bio-card h3 { font-size: 1.3rem; line-height: 1.3; }
