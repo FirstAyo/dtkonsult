@@ -26,9 +26,7 @@ Open **src/site-content.json**. It contains the business details, slide text, al
 
 ## Update the management committee
 
-Edit `pages.about.committee.members` in `src/site-content.json`. Each member's `name`, `role`, and `description` supply the portrait card and the text-only profile card.
-
-To replace a generated portrait, change `image.src` to your approved image URL or a path under `/images/`. Update `image.alt` to describe the approved photograph and set `image.isPlaceholder` to `false`. Set `image.position` (for example, `center 30%`) to adjust the crop. The placeholder notice disappears when all portraits have been replaced. Use a portrait of at least 640 by 800 pixels for best results.
+Edit `pages.about.committee.members` in `src/site-content.json`. Each member's `name` and `description` supply their text-only profile card.
 
 Header and footer logo paths are in `organization.logo`. Browser icons are `public/favicon.ico`, `public/icon-192.png`, and `public/apple-touch-icon.png`, referenced in `index.html`.
 

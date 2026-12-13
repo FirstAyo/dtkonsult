@@ -113,7 +113,7 @@
           "image": "/images/skills-web-design.webp",
           "position": "center center",
           "primary": {
-            "label": "Browse all 10 skills",
+            "label": "Browse Our Skills",
             "href": "#skills-catalogue"
           }
         },
@@ -125,7 +125,7 @@
           "image": "/images/skills-ui-ux-design.webp",
           "position": "center center",
           "primary": {
-            "label": "Browse all 10 skills",
+            "label": "Browse Our Skills",
             "href": "#skills-catalogue"
           }
         },
@@ -137,7 +137,7 @@
           "image": "/images/skills-microsoft-office.webp",
           "position": "center center",
           "primary": {
-            "label": "Browse all 10 skills",
+            "label": "Browse Our Skills",
             "href": "#skills-catalogue"
           }
         },
@@ -149,7 +149,7 @@
           "image": "/images/skills-sql-databases.webp",
           "position": "center center",
           "primary": {
-            "label": "Browse all 10 skills",
+            "label": "Browse Our Skills",
             "href": "#skills-catalogue"
           }
         }
@@ -241,11 +241,6 @@
         ]
       },
       "committee": {
-        "eyebrow": "People & leadership",
-        "title": "Management Committee",
-        "intro": "Meet the people bringing together experience in education, economics, technology, and agriculture at D+T.",
-        "placeholderNotice": "The portraits below are generated placeholders and do not depict the members. Approved photographs will replace them.",
-        "placeholderLabel": "Placeholder portrait",
         "profilesEyebrow": "Experience & expertise",
         "profilesTitle": "Meet our management",
         "members": [
@@ -253,37 +248,19 @@
             "id": "douglason-omotor",
             "name": "Prof. Douglason G. Omotor",
             "role": "Board member",
-            "description": "A Professor at Delta State University, Abraka, where he currently serves as Deputy Vice Chancellor. He previously served as an Advisor at the West African Institute for Financial and Economic Management and sits on the board of D+T.",
-            "image": {
-              "src": "/images/committee-douglason-omotor.webp",
-              "alt": "Illustrative placeholder portrait; not a photograph of Prof. Douglason G. Omotor",
-              "position": "center 30%",
-              "isPlaceholder": true
-            }
+            "description": "A Professor at Delta State University, Abraka, where he currently serves as Deputy Vice Chancellor. He previously served as an Advisor at the West African Institute for Financial and Economic Management and sits on the board of D+T."
           },
           {
             "id": "thomas-edafiogbo",
             "name": "Dr. Thomas O. Edafiogbo",
             "role": "Board member",
-            "description": "Holds a first degree in Economics/Education from Bendel State University, Ekpoma, and an M.Sc. in Economics from the University of Lagos. Dr. Edafiogbo sits on the board of D+T.",
-            "image": {
-              "src": "/images/committee-thomas-edafiogbo.webp",
-              "alt": "Illustrative placeholder portrait; not a photograph of Dr. Thomas O. Edafiogbo",
-              "position": "center 30%",
-              "isPlaceholder": true
-            }
+            "description": "Holds a first degree in Economics/Education from Bendel State University, Ekpoma, and an M.Sc. in Economics from the University of Lagos. Dr. Edafiogbo sits on the board of D+T."
           },
           {
             "id": "ochuko-omotor",
             "name": "Mr. Ochuko M. Omotor",
             "role": "Manager & board member",
-            "description": "D+T Manager and board member with years of experience in ICT and agriculture. He holds a Diploma in Computer Operations from Delta State University, Abraka, and a National Diploma in Accountancy from Delta State Polytechnic, Otefe-Oghara.",
-            "image": {
-              "src": "/images/committee-ochuko-omotor.webp",
-              "alt": "Illustrative placeholder portrait; not a photograph of Mr. Ochuko M. Omotor",
-              "position": "center 30%",
-              "isPlaceholder": true
-            }
+            "description": "D+T Manager and board member with years of experience in ICT and agriculture. He holds a Diploma in Computer Operations from Delta State University, Abraka, and a National Diploma in Accountancy from Delta State Polytechnic, Otefe-Oghara."
           }
         ]
       }

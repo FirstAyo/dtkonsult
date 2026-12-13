@@ -11,11 +11,14 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     for (const width of [1440, 390, 320]) {
       const page = await browser.newPage({ viewport: { width, height: 900 } });
       page.on('pageerror', error => errors.push(error.message));
-      await page.clock.install();
+      const startTime = new Date();
+      await page.clock.install({ time: startTime });
+      await page.clock.pauseAt(startTime);
       await page.goto('http://127.0.0.1:4173/computer-skills');
       await page.locator('.hero-image').evaluate(image => image.decode());
       assert.deepEqual(await page.locator('h1').allTextContents(), ['Computer Skills']);
       assert.equal(await page.locator('.skill-card').count(), 10);
+      assert.equal(await page.getByRole('heading', { name: 'Browse Our Computer Skills', exact: true }).count(), 1);
       assert.equal(await page.locator('.slide-dots button').count(), 4);
       const initialHeight = await page.locator('.hero').evaluate(el => el.offsetHeight);
       assert.equal(await page.locator('.hero-skill-name').textContent(), 'Web Design');
@@ -53,7 +56,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         const box = await card.boundingBox();
         assert.ok(box.x >= 0 && box.x + box.width <= width);
       }
-      await page.getByRole('link', { name: 'Browse all 10 skills' }).click();
+      await page.getByRole('link', { name: 'Browse Our Skills' }).click();
       assert.equal(new URL(page.url()).hash, '#skills-catalogue');
       await page.goto('http://127.0.0.1:4173/');
       assert.equal(await page.locator('.slide-dots button').count(), 2);

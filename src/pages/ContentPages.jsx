@@ -13,7 +13,7 @@ export function Skills() {
       <HeroCarousel slides={slides} slideDurationMs={slideDurationMs} heading={title} label="Computer skills training" />
       <section id="skills-catalogue" className="section section-compact" aria-labelledby="skills">
         <div className="container">
-          <div className="section-heading" data-animate><h2 id="skills">Browse computer skills</h2></div>
+          <div className="section-heading" data-animate><h2 id="skills">Browse Our Computer Skills</h2></div>
           <SkillCards skills={content.computerSkills} />
         </div>
       </section>

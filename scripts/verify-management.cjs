@@ -14,13 +14,13 @@ const base = process.env.PREVIEW_URL || 'http://127.0.0.1:4173';
       page.on('pageerror', error => errors.push(error.message));
       await page.goto(base + '/about');
       assert.deepEqual(await page.locator('h1').allTextContents(), ['About Us']);
-      assert.equal(await page.locator('.member-portrait-card').count(), 3);
+      assert.equal(await page.locator('.member-portrait-card').count(), 0);
       assert.equal(await page.locator('.member-bio-card').count(), 3);
       assert.equal(await page.locator('.member-bio-card img').count(), 0);
-      assert.deepEqual(await page.locator('.member-portrait-card h3').allTextContents(), committee.members.map(member => member.name));
+      assert.deepEqual(await page.locator('.member-bio-card h3').allTextContents(), committee.members.map(member => member.name));
       assert.deepEqual(await page.locator('.member-bio-card p').allTextContents(), committee.members.map(member => member.description));
-      assert.equal(await page.locator('.member-photo-label').count(), 3);
-      for (const img of await page.locator('.brand-logo, .member-photo-wrap img').all()) {
+      assert.equal(await page.locator('img[src*="committee-"]').count(), 0);
+      for (const img of await page.locator('.brand-logo').all()) {
         await img.scrollIntoViewIfNeeded();
         await img.evaluate(el => el.decode());
         const bounds = await img.boundingBox();
@@ -38,7 +38,7 @@ const base = process.env.PREVIEW_URL || 'http://127.0.0.1:4173';
         await page.keyboard.press('Escape');
         assert.equal(await page.locator('#main-navigation').isVisible(), false);
       }
-      console.log(`PASS ${width}px: responsive logos, three portraits, three text profiles, menu, no overflow`);
+      console.log(`PASS ${width}px: responsive logos, three text profiles, no portraits, menu, no overflow`);
       await page.close();
     }
     const page = await browser.newPage();
