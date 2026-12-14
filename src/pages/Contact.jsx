@@ -104,7 +104,7 @@ function ContactForm() {
         </div>
         <button className="btn btn-primary form-button" type="submit" disabled={status === 'sending'}>
           <LuMail aria-hidden="true" />
-          {status === 'sending' ? 'Sending…' : hasEndpoint ? 'Send inquiry' : 'Open in email app'}
+          {status === 'sending' ? 'Sending…' : hasEndpoint ? 'Send inquiry' : 'Send Message'}
         </button>
         <div role="status" className="form-feedback">
           {status === 'sent' && <p className="feedback-success"><LuCheck aria-hidden="true" /> Your inquiry was sent.</p>}
