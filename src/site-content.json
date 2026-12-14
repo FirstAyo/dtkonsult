@@ -97,7 +97,8 @@
         "context": "Web Design",
         "isPlaceholder": true
       }
-    ]
+    ],
+    "showTestimonials": false
   },
   "pages": {
     "skills": {

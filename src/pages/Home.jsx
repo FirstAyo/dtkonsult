@@ -6,6 +6,7 @@ import { content } from '../routes.js';
 const { home, computerSkills, farmingActivities } = content;
 const featuredSkills = home.featuredSkillIds.map((id) => computerSkills.find((skill) => skill.id === id));
 const featuredFarms = home.featuredFarmIds.map((id) => farmingActivities.find((farm) => farm.id === id));
+const testimonials = home.showTestimonials ? home.testimonials.filter((testimonial) => !testimonial.isPlaceholder) : [];
 
 export function Home() {
   return (
@@ -29,17 +30,17 @@ export function Home() {
           <FarmCards farms={featuredFarms} />
         </div>
       </section>
-      <section className="section" aria-labelledby="home-testimonials">
+      {testimonials.length > 0 && <section className="section" aria-labelledby="home-testimonials">
         <div className="container">
           <div className="section-heading" data-animate><h2 id="home-testimonials">{home.testimonialHeading}</h2></div>
           <ul className="quote-grid" role="list">
-            {home.testimonials.map((testimonial) => (
+            {testimonials.map((testimonial) => (
               <li key={testimonial.quote} data-animate>
                 <figure className="quote-card">
                   <LuQuote className="quote-icon" aria-hidden="true" />
                   <blockquote><p>{testimonial.quote}</p></blockquote>
                   <figcaption>
-                    <strong>{testimonial.isPlaceholder ? 'Sample testimonial' : testimonial.name}</strong>
+                    <strong>{testimonial.name}</strong>
                     {testimonial.context && <span>{testimonial.context}</span>}
                   </figcaption>
                 </figure>
@@ -47,7 +48,7 @@ export function Home() {
             ))}
           </ul>
         </div>
-      </section>
+      </section>}
     </>
   );
 }

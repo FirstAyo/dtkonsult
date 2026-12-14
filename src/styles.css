@@ -339,7 +339,6 @@ main:focus { outline: none; }
 .contact-form-card, .contact-details { border-radius: var(--radius); border: 1px solid var(--line); padding: clamp(1.25rem, 3vw, 2rem); }
 .contact-form-card { background: var(--white); }
 .contact-form-card h2, .contact-details h2 { font-size: 1.8rem; letter-spacing: -.04em; }
-.form-note { margin-top: .55rem; color: var(--muted); }
 .contact-form-card form { margin-top: 1.15rem; }
 .field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
 .field { display: grid; gap: .4rem; margin-bottom: .9rem; }

@@ -69,12 +69,10 @@ function ContactForm() {
   return (
     <section className="contact-form-card" aria-labelledby="contact-form-heading" data-animate>
       <h2 id="contact-form-heading">Send an inquiry</h2>
-      {!hasEndpoint && <p className="form-note" id="contact-form-note">This form opens a draft in your email app.</p>}
       <form
         action={contact.formEndpoint || 'mailto:' + organization.email}
         method="post"
         onSubmit={sendInquiry}
-        aria-describedby={!hasEndpoint ? 'contact-form-note' : undefined}
       >
         <div className="field-pair">
           <div className="field">

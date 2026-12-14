@@ -21,7 +21,7 @@ Open **src/site-content.json**. It contains the business details, slide text, al
 - Edit the titles, summaries, and detail copy directly. Keep the existing IDs if you want existing links to keep working.
 - Choose three skill IDs in **home.featuredSkillIds** and three farming IDs in **home.featuredFarmIds**. The lists control the homepage card order.
 - Put replacement photos in **public/images/** and update the corresponding **image** or **image.src** value in the JSON. The source photos are illustrative placeholders. Update the alt text with each replacement image.
-- Add approved quotes and names under **home.testimonials** and set **isPlaceholder** to false. Sample quotes are identified on the homepage.
+- Testimonials are hidden while **home.showTestimonials** is false. To publish real testimonials, add approved quotes and names under **home.testimonials**, set their **isPlaceholder** flags to false, and set **home.showTestimonials** to true. Placeholder entries are never displayed.
 - Check **organization.siteUrl**, **organization.whatsappNumber**, office details, phone, and public email before launch. The initial WhatsApp number uses the phone publicly listed by D+T. Confirm it accepts WhatsApp messages.
 
 ## Update the management committee
